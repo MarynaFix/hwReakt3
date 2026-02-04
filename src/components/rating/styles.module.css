@@ -1,0 +1,23 @@
+.imgStars {
+  width: 700px;
+  height: 200px;
+}
+button {
+  padding: 10px;
+  border: 1px solid rgb(215, 232, 139);
+  border-radius: 5px;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.ratingContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
